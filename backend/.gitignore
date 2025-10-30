@@ -1,0 +1,5 @@
+/venv
+/requirements.txt
+/app/generated/prisma
+__pycache__/
+*.pyc

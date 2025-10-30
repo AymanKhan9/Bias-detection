@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+transformers
+torch
+scikit-learn
+python-multipart   # for file uploads
+pydantic[email]    # for input validation
